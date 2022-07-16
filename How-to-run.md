@@ -1,5 +1,3 @@
-Welcome to the Exercise-Chatroom wiki!
-
 # How to build Chatroom environment
 
 01. Open Visual Studio
