@@ -1,11 +1,11 @@
-# Pre-requisites
+## Pre-requisites
 
 * Installed RabbitMQ Server
 * Installed MS SQL Server
 * Installed .NET 6
 * Installed Visual Studio
 
-# How to build Chatroom environment
+## How to build Chatroom environment
 
 01. Open Visual Studio
 02. Open "File -> Open -> Project/Solution"
@@ -20,7 +20,7 @@
 11. Run command "cd Chatroom.UI"
 12. Run command "dotnet run"
 
-# How to use Chatroom post build
+## How to use Chatroom post build
 
 01. Open browser and go to "https://localhost:7221"
 02. Click in "New User"
