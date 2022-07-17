@@ -2,9 +2,9 @@ Welcome to the Exercise-Chatroom wiki!
 
 ## Chatroom Pre-requisites
 
-* Installed RabbitMQ Server
-* Installed MS SQL Server
-* Installed .NET 6
+* RabbitMQ Server
+* MS SQL Server
+* .NET 6
 
 [[How to run with Installer|How to run with Installer]]
 
