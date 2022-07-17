@@ -1,7 +1,3 @@
-## Pre-requisites
-
-* Visual Studio
-
 01. Open Visual Studio
 02. Open "File -> Open -> Project/Solution"
 03. Select "\Chatroom\Chatroom.sln"
