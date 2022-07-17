@@ -1,6 +1,6 @@
 ## Pre-requisites
 
-* Installed Visual Studio
+* Visual Studio
 
 ## How to build Chatroom environment
 
