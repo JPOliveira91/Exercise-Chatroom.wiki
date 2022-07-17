@@ -2,8 +2,6 @@
 
 * Visual Studio
 
-## How to build Chatroom environment
-
 01. Open Visual Studio
 02. Open "File -> Open -> Project/Solution"
 03. Select "\Chatroom\Chatroom.sln"
@@ -16,10 +14,4 @@
 10. Open new "View -> Terminal"
 11. Run command "cd Chatroom.UI"
 12. Run command "dotnet run"
-
-## How to use Chatroom post build
-
-01. Open browser and go to "https://localhost:7221"
-02. Click in "New User"
-03. Create a new user
-04. After user creation, fell free to use the chatroom
+13. Open browser and go to "https://localhost:7221" or "http://localhost:5221"
